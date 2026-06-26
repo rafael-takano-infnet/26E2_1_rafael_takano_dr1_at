@@ -1,0 +1,4 @@
+com/hospital/api/MedicoServiceTest.class
+com/hospital/api/PacienteServiceTest.class
+com/hospital/api/HospitalApiApplicationTests.class
+com/hospital/api/PacienteIntegrationTest.class
